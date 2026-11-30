@@ -144,11 +144,11 @@ OpenCode: 1610 sessions, 1089 subagent sessions
 Today: $2.34 (8 sessions) | This week: $14.21 (37 sessions)
 
 Waste signals:
-  HIGH  ses_abc Bright-Butterfly (lilysbeauty): $1.86 — 3.4x project median ($0.55)
+  HIGH  ses_abc Bright-Butterfly (acme-boutique): $1.86 — 3.4x project median ($0.55)
     → Investigate session for unnecessary loops or re-prompts. Potential savings: $1.31
-  MED   ses_def Cool-Ocean (reka-travel): 87% subagent overhead ($0.82 / $0.94)
+  MED   ses_def Cool-Ocean (demo-travel): 87% subagent overhead ($0.82 / $0.94)
     → Evaluate whether subagent delegation was necessary vs inline. Potential savings: $0.57
-  LOW   Project lilysbeauty: Cache hit rate 12% (P10 = 25%)
+  LOW   Project acme-boutique: Cache hit rate 12% (P10 = 25%)
     → Consider CLAUDE.md optimization for better caching. Potential savings: $2.48
 
 Summary: 3 waste signals found. Potential savings: $4.36/day

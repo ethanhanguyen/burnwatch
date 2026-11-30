@@ -27,7 +27,7 @@ Make sure you've run at least one session.
 burnwatch                  # today's waste report (all harnesses)
 burnwatch --json           # machine-readable JSON output
 burnwatch --harness opencode    # filter to one harness
-burnwatch --project reka-travel # filter to specific project
+burnwatch --project demo-travel # filter to specific project
 burnwatch --days 7              # look back 7 days
 burnwatch --verbose             # show all sessions, not just waste
 burnwatch --min-cost 5          # hide signals below $5
@@ -57,15 +57,15 @@ $ burnwatch
 OpenCode: 42 sessions, 8 subagent sessions
 Today: $2.34 (8 sessions) | This week: $14.21 (37 sessions)
 
-Project lilysbeauty: $24.50 (median $0.88/session)
+Project acme-boutique: $24.50 (median $0.88/session)
 
 Waste signals:
-  HIGH ses_abc Bright-Butterfly (lilysbeauty): $1.86 — 3.4x project baseline (μ = $0.55)
+  HIGH ses_abc Bright-Butterfly (acme-boutique): $1.86 — 3.4x project baseline (μ = $0.55)
     Model: claude-sonnet-4-6, 12.3K in / 150.0K out
     → Investigate session for unnecessary loops or re-prompts. Potential savings: $1.31
-  MED  ses_def Cool-Ocean (reka-travel): 87% subagent overhead ($0.82 / $0.94)
+  MED  ses_def Cool-Ocean (demo-travel): 87% subagent overhead ($0.82 / $0.94)
     → Evaluate whether subagent delegation was necessary vs inline. Potential savings: $0.57
-  LOW  Project lilysbeauty: Cache hit rate 12% (P10 = 25%)
+  LOW  Project acme-boutique: Cache hit rate 12% (P10 = 25%)
     → Consider CLAUDE.md optimization for better caching. Potential savings: $2.48
 
 Summary: 3 waste signals found. Potential savings: $4.36
@@ -76,7 +76,7 @@ With `--show-trends`:
 ```
 $ burnwatch --show-trends
 ...
-Project lilysbeauty: $24.50 (median $0.88/session)
+Project acme-boutique: $24.50 (median $0.88/session)
 
 Trends:
   Cost:    $12.34/wk → $8.76/wk (↓ 29%)
