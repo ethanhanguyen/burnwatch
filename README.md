@@ -6,6 +6,10 @@ Burnwatch reads your local AI agent session data and pinpoints the exact session
 
 Works offline. Zero configuration. No API keys, no cloud, no telemetry.
 
+![burnwatch demo](demo.gif)
+
+*Real report on 7 days of local agent sessions — waste signals with model, token, and savings breakdown. Project names are anonymized hashes; nothing leaves your machine.*
+
 ## Supported Agents
 
 | Agent | Status | Source |
