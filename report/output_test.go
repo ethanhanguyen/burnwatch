@@ -466,8 +466,8 @@ func TestFormatText_Verbose(t *testing.T) {
 
 func TestFindBaselineForSignal(t *testing.T) {
 	baselines := map[string]analyze.Baseline{
-		"*":                {Project: "*", CostMean: 1.0},
-		"proj1:opencode":   {Project: "proj1", Harness: "opencode", CostMean: 5.0},
+		"*":                 {Project: "*", CostMean: 1.0},
+		"proj1:opencode":    {Project: "proj1", Harness: "opencode", CostMean: 5.0},
 		"proj2:claude-code": {Project: "proj2", Harness: "claude-code", CostMean: 10.0},
 	}
 
