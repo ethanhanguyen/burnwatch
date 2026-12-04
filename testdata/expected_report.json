@@ -44,7 +44,7 @@
       "project": "project-a",
       "severity": "medium",
       "reason": "fragmentation_index",
-      "detail": "Project project-a had 4 sessions on 2026-05-01, fragmentation index = 3.4",
+      "detail": "Project project-a had 4 sessions on 2026-05-02, fragmentation index = 3.4",
       "metric": 3.426931951943193,
       "threshold": 3,
       "session_cost": 0.6497440000000001
@@ -54,7 +54,7 @@
       "project": "project-a",
       "severity": "medium",
       "reason": "fragmentation_index",
-      "detail": "Project project-a had 4 sessions on 2026-05-01, fragmentation index = 3.4",
+      "detail": "Project project-a had 4 sessions on 2026-05-02, fragmentation index = 3.4",
       "metric": 3.426931951943193,
       "threshold": 3,
       "session_cost": 1.1220400000000001
@@ -64,7 +64,7 @@
       "project": "project-b",
       "severity": "medium",
       "reason": "fragmentation_index",
-      "detail": "Project project-b had 4 sessions on 2026-04-30, fragmentation index = 3.6",
+      "detail": "Project project-b had 4 sessions on 2026-05-01, fragmentation index = 3.6",
       "metric": 3.564804525939533,
       "threshold": 3,
       "session_cost": 1.1478760000000001

@@ -7,11 +7,11 @@ Project sample/project: $1.25 (median $1.25/session)
 Project project-c: $0.92 (median $0.92/session)
 
 Waste signals:
-  MEDIUM ses_2163602ddffeCM8K (project-a): $0.65 — Project project-a had 4 sessions on 2026-05-01, fragmentation index = 3.4
+  MEDIUM ses_2163602ddffeCM8K (project-a): $0.65 — Project project-a had 4 sessions on 2026-05-02, fragmentation index = 3.4
     → Consolidate fragmented sessions — fewer, longer sessions cache better. Potential savings: $0.45
-  MEDIUM ses_21644a56effeG9LM (project-a): $1.12 — Project project-a had 4 sessions on 2026-05-01, fragmentation index = 3.4
+  MEDIUM ses_21644a56effeG9LM (project-a): $1.12 — Project project-a had 4 sessions on 2026-05-02, fragmentation index = 3.4
     → Consolidate fragmented sessions — fewer, longer sessions cache better. Potential savings: $0.79
-  MEDIUM ses_21a27e8c8ffehXZT (project-b): $1.15 — Project project-b had 4 sessions on 2026-04-30, fragmentation index = 3.6
+  MEDIUM ses_21a27e8c8ffehXZT (project-b): $1.15 — Project project-b had 4 sessions on 2026-05-01, fragmentation index = 3.6
     → Consolidate fragmented sessions — fewer, longer sessions cache better. Potential savings: $0.80
   MEDIUM ses_2160cb748ffeT2ys (project-a): $0.09 — output/input ratio 0.0107 (P10 = 0.0519)
     → Consider whether this task needed full agent interaction. Potential savings: $0.05

@@ -53,6 +53,10 @@ func runPipeline(events []source.TokenEvent) (
 
 func setupTestEnv(t *testing.T) {
 	t.Helper()
+	// Deterministic across machines: CI runs in UTC, dev machines don't. Pin the
+	// clock, the zone, and normalize fixture timestamps to UTC so day-grouping
+	// (Truncate(24h) is location-sensitive) produces identical output everywhere.
+	t.Setenv("TZ", "UTC")
 	NowFunc = func() time.Time { return fixedTime }
 	dbPath, err := filepath.Abs(filepath.Join("..", "testdata", "opencode_sample.db"))
 	if err != nil {
@@ -79,7 +83,15 @@ func collectTestEvents(t *testing.T) []source.TokenEvent {
 	if len(sources) == 0 {
 		t.Fatal("no sources discovered")
 	}
-	return CollectEvents(sources)
+	events := CollectEvents(sources)
+	// Normalize fixture timestamps to UTC: Truncate(24h) day-grouping is
+	// location-sensitive, so a local-zone timestamp renders a different date
+	// in CI (UTC) than on a dev machine — the golden files must not depend on
+	// the runner's timezone.
+	for i := range events {
+		events[i].Timestamp = events[i].Timestamp.UTC()
+	}
+	return events
 }
 
 func TestGoldenText(t *testing.T) {
